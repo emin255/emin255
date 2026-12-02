@@ -1,5 +1,12 @@
-## Hi there 👋
+## Merhaba, ben Muhammet Emin Karagöz
+Ben Yıldız Teknik Üniversitesinde Bilgisayar Mühendisliği öğrencisiyim. Backend ve Akıllı Kontrat Güvenliği konularıyla ilgileniyorum ve bu konular üzerinde projeler geliştiriyorum.
+Aşağıdaki 2 repository üzerinde en çok çalıştığım ve güvendiğim projelerimdir.
+https://github.com/emin255/SelfImprovementApp.git
+Bu proje spor salonundaki gelişimi ve besin değerlerini takip etmek için yaptığım ve düzenli olarak kullandığım bir android uygulamasıdır.
+https://github.com/emin255/defi-dashboard.git
+Bu proje piyasa verilerini takip etmek için kurduğum bir web sitesidir.
 
+Şuan akıllı kontrat güvenliği üzerindeki bilgimi genişletmeye çalışmaktayım, bu amaç doğrultusunda ise ethernaut görevlerini bitirmiş, damn vulnarable defi görevleri üzerinde ise çalışmaya başladım bunlara paralel olarak da eski audit raporlarını okuyup özetlerini çıkarmaktayım.
 <!--
 **emin255/emin255** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
